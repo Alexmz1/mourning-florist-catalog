@@ -3,7 +3,7 @@ import OrderForm from "./orderForm";
 
 const Contact = () => {
   return (
-    <section id="contact" className="bg-gray-100 pb-20" style={{ backgroundImage: 'url(/images/bgContact.jpg)', backgroundSize: 'cover', backgroundPosition: 'center',}}>
+    <section id="contact" className="bg-gray-100 pb-20" style={{ backgroundImage: 'url(/images/bgContact.webp)', backgroundSize: 'cover', backgroundPosition: 'center',}}>
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"> 
         <path fill="white" fillOpacity="1" d="M0,224L80,218.7C160,213,320,203,480,181.3C640,160,800,128,960,128C1120,128,1280,160,1360,176L1440,192L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"></path>
       </svg>
