@@ -6,7 +6,7 @@ const Info = () => {
       <div className="container mx-auto pt-28 sm:pt-44 px-4 sm:px-6 lg:px-8 text-center max-w-screen-md">
 
         <Image 
-          src="/images/logo/logo.png" 
+          src="/images/logo/logo.webp" 
           alt="Logo Fleuriste"
           width={600} 
           height={200} 

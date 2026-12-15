@@ -8,53 +8,54 @@ const Compositions = () => {
       id: 1,
       title: "Les coeurs",
       images: [
-        { id: 1, src: "/images/coeur/coeur2D.jpg", alt: "Arrangement 5", name: "Coeur 2D", price: "350€" },
-        { id: 2, src: "/images/coeur/coeur3.jpg", alt: "Arrangement 3", name: "Coeur blanc", price: "250€" },
-        { id: 3, src: "/images/coeur/coeur65cm1.jpg", alt: "Arrangement 6", name: "Coeur 65cm", price: "250€" },
-        { id: 4, src: "/images/coeur/coeur65cm2.jpg", alt: "Arrangement 7", name: "Coeur 65cm", price: "250€" },
-        { id: 5, src: "/images/coeur/coeur65cm3.jpg", alt: "Arrangement 8", name: "Coeur 65cm", price: "250€" },
-        { id: 6, src: "/images/coeur/coeur5.jpeg", alt: "Arrangement 9", name: "Coeur 65cm", price: "250€" },
-        { id: 7, src: "/images/coeur/coeur6.jpeg", alt: "Arrangement 10", name: "Coeur 65cm", price: "250€" },
-        { id: 8, src: "/images/coeur/coeurEvide.jpeg", alt: "Arrangement 9", name: "Coeur Evidé", price: "180€" },
-        { id: 9, src: "/images/coeur/coeur1.jpeg", alt: "Arrangement 1", name: "Coeur 40cm", price: "150€" },
-        { id: 10, src: "/images/coeur/coeur2.jpg", alt: "Arrangement 2", name: "Coeur 40cm", price: "150€" },
-        { id: 11, src: "/images/coeur/coeur4.jpg", alt: "Arrangement 4", name: "Coeur 40cm", price: "150€" },
-        { id: 12, src: "/images/coeur/coeur7.jpeg", alt: "Arrangement 5", name: "Coeur 40cm", price: "150€" },
+        { id: 1, src: "/images/coeur/coeur2D.webp", alt: "Arrangement 5", name: "Coeur 2D", price: "350€" },
+        { id: 2, src: "/images/coeur/coeur3.webp", alt: "Arrangement 3", name: "Coeur blanc", price: "250€" },
+        { id: 3, src: "/images/coeur/coeur65cm1.webp", alt: "Arrangement 6", name: "Coeur 65cm", price: "250€" },
+        { id: 4, src: "/images/coeur/coeur65cm2.webp", alt: "Arrangement 7", name: "Coeur 65cm", price: "250€" },
+        { id: 5, src: "/images/coeur/coeur65cm3.webp", alt: "Arrangement 8", name: "Coeur 65cm", price: "250€" },
+        { id: 6, src: "/images/coeur/coeur5.webp", alt: "Arrangement 9", name: "Coeur 65cm", price: "250€" },
+        { id: 7, src: "/images/coeur/coeur6.webp", alt: "Arrangement 10", name: "Coeur 65cm", price: "250€" },
+        { id: 8, src: "/images/coeur/coeurEvide.webp", alt: "Arrangement 9", name: "Coeur Evidé", price: "180€" },
+        { id: 9, src: "/images/coeur/coeur1.webp", alt: "Arrangement 1", name: "Coeur 40cm", price: "150€" },
+        { id: 10, src: "/images/coeur/coeur2.webp", alt: "Arrangement 2", name: "Coeur 40cm", price: "150€" },
+        { id: 11, src: "/images/coeur/coeur4.webp", alt: "Arrangement 4", name: "Coeur 40cm", price: "150€" },
+        { id: 12, src: "/images/coeur/coeur7.webp", alt: "Arrangement 5", name: "Coeur 40cm", price: "150€" },
       ]
     },
     {
       id: 2,
       title: "Les couronnes",
       images: [
-        { id: 1, src: "/images/couronne/couronne1.jpg", alt: "Arrangement Funéraire 1", name: "Couronne", price: "300€" },
-        { id: 2, src: "/images/couronne/couronne2.jpg", alt: "Arrangement Funéraire 2", name: "Couronne", price: "300€" },
-        { id: 3, src: "/images/couronne/couronne3.jpeg", alt: "Arrangement Funéraire 3", name: "Couronne", price: "300€" },
-        { id: 4, src: "/images/couronne/couronne4.jpg", alt: "Arrangement Funéraire 4", name: "Couronne", price: "300€" },
-        { id: 5, src: "/images/couronne/couronne5.jpg", alt: "Arrangement Funéraire 5", name: "Couronne", price: "300€" },
+        { id: 1, src: "/images/couronne/couronne1.webp", alt: "Arrangement Funéraire 1", name: "Couronne", price: "300€" },
+        { id: 2, src: "/images/couronne/couronne2.webp", alt: "Arrangement Funéraire 2", name: "Couronne", price: "300€" },
+        { id: 3, src: "/images/couronne/couronne3.webp", alt: "Arrangement Funéraire 3", name: "Couronne", price: "300€" },
+        { id: 4, src: "/images/couronne/couronne4.webp", alt: "Arrangement Funéraire 4", name: "Couronne", price: "300€" },
+        { id: 5, src: "/images/couronne/couronne5.webp", alt: "Arrangement Funéraire 5", name: "Couronne", price: "300€" },
       ]
     },
     {
       id: 3,
       title: "Les coussins",
       images: [
-        { id: 1, src: "/images/coussin/coussin.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "200€" },
-        { id: 2, src: "/images/coussin/coussinOrange.jpeg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "200€" },
-        { id: 3, src: "/images/coussin/coussin1.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
-        { id: 4, src: "/images/coussin/coussinBlanc.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
-        { id: 5, src: "/images/coussin/coussinFushia.jpeg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
-        { id: 6, src: "/images/coussin/coussinPeche.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
-        { id: 7, src: "/images/coussin/coussinViolineBleu.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
-        { id: 8, src: "/images/coussin/coussinPanier.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
-        { id: 9, src: "/images/coussin/coussinRosePastel.jpg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "140€" },
-        { id: 10, src: "/images/coussin/coussinViolineBlanc.jpeg", alt: "Bouquet Souvenir 1", name: "Coussin", price: "140€" },
-        { id: 11, src: "/images/coussin/petitCoussin.jpg", alt: "Bouquet Souvenir 1", name: "Petit Coussin", price: "140€" },
+        { id: 1, src: "/images/coussin/coussin.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "200€" },
+        { id: 2, src: "/images/coussin/coussinOrange.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "200€" },
+        { id: 3, src: "/images/coussin/coussin1.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
+        { id: 4, src: "/images/coussin/coussinBlanc.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
+        { id: 5, src: "/images/coussin/coussinFushia.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
+        { id: 6, src: "/images/coussin/coussinPeche.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
+        { id: 7, src: "/images/coussin/coussinViolineBleu.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
+        { id: 8, src: "/images/coussin/coussinPanier.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "170€" },
+        { id: 9, src: "/images/coussin/coussinRosePastel.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "140€" },
+        { id: 10, src: "/images/coussin/coussinViolineBlanc.webp", alt: "Bouquet Souvenir 1", name: "Coussin", price: "140€" },
+        { id: 11, src: "/images/coussin/petitCoussin.webp", alt: "Bouquet Souvenir 1", name: "Petit Coussin", price: "140€" },
       ]
     },
     {
       id: 4,
       title: "Les croix",
       images: [
-        { id: 1, src: "/images/croix/croix1.jpg", alt: "Bouquet Souvenir 1", name: "Croix", price: "300€" },
+        { id: 1, src: "/images/croix/croix1.webp", alt: "Bouquet Souvenir 1", name: "Croix", price: "300€" },
+        { id: 2, src: "/images/croix/croix2.webp", alt: "Bouquet Souvenir 1", name: "Croix", price: "300€" }
       ]
     },
     {
@@ -62,23 +63,32 @@ const Compositions = () => {
       title: "Les dessus de cercueil",
       description: "Le prix varie en fonction de la taille et de la composition. 120cm de long, 30cm de large 250€. 150cm de long, 40cm de large 300€.",
       images: [
-        { id: 1, src: "/images/dessusCercueil/dessusCercueil1.jpg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
-        { id: 2, src: "/images/dessusCercueil/dessusCercueil2.jpg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
-        { id: 3, src: "/images/dessusCercueil/dessusCercueil3.jpg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
-        { id: 4, src: "/images/dessusCercueil/dessusCercueil4.jpg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
-        { id: 5, src: "/images/dessusCercueil/dessusCercueil5.jpeg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
-        { id: 6, src: "/images/dessusCercueil/dessusCercueil6.jpeg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
-        { id: 7, src: "/images/dessusCercueil/dessusCercueilTombant.jpg", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil tombant", price: "100€" },
+        { id: 1, src: "/images/dessusCercueil/dessusCercueil1.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
+        { id: 2, src: "/images/dessusCercueil/dessusCercueil2.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
+        { id: 3, src: "/images/dessusCercueil/dessusCercueil3.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
+        { id: 4, src: "/images/dessusCercueil/dessusCercueil4.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
+        { id: 5, src: "/images/dessusCercueil/dessusCercueil5.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
+        { id: 6, src: "/images/dessusCercueil/dessusCercueil6.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil", price: "250€ - 300€" },
+        { id: 7, src: "/images/dessusCercueil/dessusCercueilTombant.webp", alt: "Bouquet Souvenir 1", name: "Dessus de cercueil tombant", price: "100€" },
       ]
     },
     {
       id: 6,
+      title: "Les dessus de cercueil goutte",
+      images: [
+        { id: 1, src: "/images/dessusCercueilGoutte/dessusCercueilGoutte1.webp", alt: "Dessus de cercueil goutte 1", name: "Dessus de cercueil goutte", price: "150€" },
+        { id: 2, src: "/images/dessusCercueilGoutte/dessusCercueilGoutte2.webp", alt: "Dessus de cercueil goutte 2", name: "Dessus de cercueil goutte", price: "150€" },
+        { id: 3, src: "/images/dessusCercueilGoutte/dessusCercueilGoutte3.webp", alt: "Dessus de cercueil goutte 3", name: "Dessus de cercueil goutte", price: "150€" }      
+      ]
+    },
+    {
+      id: 7,
       title: "Les gerbes piquées",
       images: [
-        { id: 1, src: "/images/gerbePiquet/gerbePiquet1.jpg", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
-        { id: 2, src: "/images/gerbePiquet/gerbePiquet2.jpg", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
-        { id: 3, src: "/images/gerbePiquet/gerbePiquet3.jpg", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
-        { id: 4, src: "/images/gerbePiquet/gerbePiquet4.jpg", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
+        { id: 1, src: "/images/gerbePiquet/gerbePiquet1.webp", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
+        { id: 2, src: "/images/gerbePiquet/gerbePiquet2.webp", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
+        { id: 3, src: "/images/gerbePiquet/gerbePiquet3.webp", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
+        { id: 4, src: "/images/gerbePiquet/gerbePiquet4.webp", alt: "Bouquet Souvenir 1", name: "Gerbe piquet", price: "100€" },
       ]
     }
   ];
